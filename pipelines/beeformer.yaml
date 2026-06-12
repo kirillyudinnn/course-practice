@@ -1,0 +1,24 @@
+name: beeformer
+
+stages:
+  - name: get_config_from_server
+    module: stages.get_config_from_server
+    function: main
+  - name: init_configs
+    module: stages.beeformer.init_configs
+    function: main
+  - name: filter_items
+    module: stages.beeformer.filter_items
+    function: main
+  - name: load_interactions
+    module: stages.beeformer.load_interactions
+    function: main
+  - name: load_content
+    module: stages.beeformer.load_content
+    function: main
+  - name: export_s3
+    module: stages.beeformer.export_s3
+    function: main
+  - name: train_model
+    module: stages.beeformer.train_model
+    function: main

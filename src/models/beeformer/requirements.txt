@@ -1,0 +1,7 @@
+torch==2.9.1
+pandas
+structlog
+pyarrow
+fastparquet
+clearml==2.1.5
+transformers==4.41.0

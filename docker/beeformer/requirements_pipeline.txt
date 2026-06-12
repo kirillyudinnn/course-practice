@@ -1,0 +1,5 @@
+-r requirements-base.txt
+
+onetl[files, s3]>=0.15.0
+clearml==2.1.5
+requests
